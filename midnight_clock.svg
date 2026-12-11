@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="bgCl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#1D446E"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bgCl)"/>
+  <!-- Fireworks -->
+  <g stroke="#FDE047" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <line x1="120" y1="90" x2="120" y2="56"/><line x1="120" y1="90" x2="120" y2="124"/>
+    <line x1="120" y1="90" x2="86" y2="90"/><line x1="120" y1="90" x2="154" y2="90"/>
+    <line x1="120" y1="90" x2="96" y2="66"/><line x1="120" y1="90" x2="144" y2="114"/>
+    <line x1="120" y1="90" x2="144" y2="66"/><line x1="120" y1="90" x2="96" y2="114"/>
+  </g>
+  <g stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <line x1="485" y1="105" x2="485" y2="75"/><line x1="485" y1="105" x2="485" y2="135"/>
+    <line x1="485" y1="105" x2="455" y2="105"/><line x1="485" y1="105" x2="515" y2="105"/>
+    <line x1="485" y1="105" x2="464" y2="84"/><line x1="485" y1="105" x2="506" y2="126"/>
+    <line x1="485" y1="105" x2="506" y2="84"/><line x1="485" y1="105" x2="464" y2="126"/>
+  </g>
+  <!-- Spasskaya Clock Face -->
+  <rect x="206" y="102" width="188" height="238" rx="8" fill="#991B1B" stroke="#7F1D1D" stroke-width="3"/>
+  <polygon points="300,24 236,102 364,102" fill="#166534" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="300,6 304,16 315,16 306,22 309,32 300,26 291,32 294,22 285,16 296,16" fill="#EF4444" stroke="#FDE047" stroke-width="1.5"/>
+  <circle cx="300" cy="204" r="72" fill="#0F172A" stroke="#F59E0B" stroke-width="6"/>
+  <circle cx="300" cy="204" r="62" fill="none" stroke="#FDE68A" stroke-width="1.5" stroke-dasharray="4,12"/>
+  <!-- 12, 3, 6, 9 markers -->
+  <g fill="#FDE047">
+    <rect x="297" y="140" width="6" height="14" rx="2"/>
+    <rect x="297" y="254" width="6" height="14" rx="2"/>
+    <rect x="236" y="201" width="14" height="6" rx="2"/>
+    <rect x="350" y="201" width="14" height="6" rx="2"/>
+  </g>
+  <!-- Hands at 11:59 -->
+  <line x1="300" y1="204" x2="294" y2="162" stroke="#FDE047" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="204" x2="298" y2="146" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="300" cy="204" r="6" fill="#F59E0B"/>
+</svg>

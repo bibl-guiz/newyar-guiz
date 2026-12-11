@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Новый год">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Cpolygon points='32,12 16,48 48,48' fill='%2315803D'/%3E%3Cpolygon points='32,8 34,13 39,13 35,16 37,21 32,18 27,21 29,16 25,13 30,13' fill='%23FDE047'/%3E%3Ccircle cx='28' cy='34' r='3' fill='%23EF4444'/%3E%3Ccircle cx='37' cy='41' r='3' fill='%2338BDF8'/%3E%3Crect x='28' y='48' width='8' height='8' fill='%2378350F'/%3E%3C/svg%3E">
+  <script>
+    if (location.protocol !== 'file:') {
+      var m = document.createElement('link');
+      m.rel = 'manifest';
+      m.href = 'manifest.json';
+      document.head.appendChild(m);
+    }
+  </script>
+  <title>Новогодний калейдоскоп — Праздничная викторина</title>
+  <meta name="description" content="Праздничная новогодняя викторина на русском и якутском языках: традиции России и Якутии, Чысхаан и Дед Мороз, зимние сказки, фильмы и Новый год в мире. 30 вопросов и именной диплом!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Новогодний калейдоскоп">
+  <meta property="og:title" content="Новогодний калейдоскоп — Праздничная викторина">
+  <meta property="og:description" content="30 увлекательных вопросов о Новом годе, зимних чудесах Якутии, любимых сказках и традициях народов мира. На русском и якутском языках!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <!-- START SCREEN -->
+    <section id="screen-start" class="screen card start-card" aria-labelledby="app-title">
+      <div class="hero-banner">
+        <svg class="hero-svg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Новогодняя ночь: северное сияние, нарядная ёлка, снежинки и сэргэ">
+          <defs>
+            <linearGradient id="nySky" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#07162C" />
+              <stop offset="58%" stop-color="#12365F" />
+              <stop offset="100%" stop-color="#1E5888" />
+            </linearGradient>
+            <linearGradient id="nyAurora" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#34D399" stop-opacity="0" />
+              <stop offset="30%" stop-color="#34D399" stop-opacity="0.42" />
+              <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+            </linearGradient>
+            <radialGradient id="treeGlow" cx="50%" cy="46%" r="36%">
+              <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.46" />
+              <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.12" />
+              <stop offset="100%" stop-color="#12365F" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <rect width="800" height="300" fill="url(#nySky)" />
+          <path d="M30,78 Q220,18 410,74 T770,48 L770,126 Q580,152 400,104 T30,132 Z" fill="url(#nyAurora)" />
+          <rect width="800" height="300" fill="url(#treeGlow)" />
+
+          <!-- Falling snowflakes & stars -->
+          <g fill="#FFFFFF" opacity="0.82">
+            <circle cx="88" cy="48" r="2.2" /><circle cx="152" cy="96" r="1.8" /><circle cx="226" cy="42" r="2.4" />
+            <circle cx="310" cy="70" r="1.6" /><circle cx="496" cy="54" r="2.2" /><circle cx="585" cy="88" r="1.9" />
+            <circle cx="695" cy="46" r="2.5" /><circle cx="742" cy="114" r="1.8" /><circle cx="118" cy="158" r="2.1" />
+            <circle cx="628" cy="152" r="2.1" />
+          </g>
+
+          <!-- Distant snowy mountains & taiga -->
+          <path d="M0,225 Q160,178 310,214 T620,198 T800,216 L800,300 L0,300 Z" fill="#133457" opacity="0.9" />
+          <path d="M0,236 L22,212 L42,235 L64,206 L86,235 L110,214 L132,236 L158,208 L182,235 L208,216 L232,236 L570,236 L596,212 L620,235 L646,208 L672,235 L698,215 L722,236 L750,210 L776,235 L800,218 L800,300 L0,300 Z" fill="#18435A" />
+
+          <!-- Sparkling snowy hills -->
+          <path d="M0,248 Q220,226 440,246 T800,238 L800,300 L0,300 Z" fill="#DCEAF7" />
+          <path d="M0,268 Q260,250 520,270 T800,260 L800,300 L0,300 Z" fill="#F1F7FD" />
+
+          <!-- Centerpiece Festive New Year Tree -->
+          <g transform="translate(400, 34)">
+            <rect x="-13" y="196" width="26" height="32" rx="3" fill="#6E4726" />
+            <polygon points="0,108 -92,204 92,204" fill="#14532D" />
+            <polygon points="0,66 -74,154 74,154" fill="#166534" />
+            <polygon points="0,26 -54,104 54,104" fill="#15803D" />
+            <!-- Golden garlands -->
+            <path d="M-40,90 Q0,108 40,86" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-dasharray="4,4" />
+            <path d="M-60,138 Q0,162 60,134" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-dasharray="4,4" />
+            <path d="M-78,188 Q0,214 78,184" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-dasharray="4,4" />
+            <!-- Colorful baubles -->
+            <circle cx="-22" cy="82" r="5.5" fill="#EF4444" />
+            <circle cx="20" cy="92" r="5.5" fill="#F59E0B" />
+            <circle cx="-38" cy="134" r="6.5" fill="#38BDF8" />
+            <circle cx="6" cy="128" r="6.5" fill="#EF4444" />
+            <circle cx="42" cy="140" r="6" fill="#FDE047" />
+            <circle cx="-54" cy="184" r="7" fill="#F59E0B" />
+            <circle cx="-6" cy="180" r="7" fill="#EC4899" />
+            <circle cx="48" cy="186" r="7" fill="#38BDF8" />
+            <!-- Top Star -->
+            <polygon points="0,0 5,13 19,13 8,21 12,34 0,26 -12,34 -8,21 -19,13 -5,13" fill="#EF4444" stroke="#FDE047" stroke-width="2" />
+            <!-- Presents under tree -->
+            <rect x="-78" y="206" width="28" height="24" rx="3" fill="#DC2626" />
+            <rect x="-66" y="206" width="4" height="24" fill="#FDE047" />
+            <rect x="48" y="208" width="26" height="22" rx="3" fill="#2563EB" />
+            <rect x="59" y="208" width="4" height="22" fill="#FFFFFF" />
+          </g>
+
+          <!-- Cheerful Snowman on left -->
+          <g transform="translate(154, 186)">
+            <circle cx="0" cy="56" r="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+            <circle cx="0" cy="24" r="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+            <circle cx="0" cy="-1" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+            <polygon points="2,-1 16,2 2,4" fill="#F97316" />
+            <circle cx="-4" cy="-4" r="1.8" fill="#0F172A" />
+            <circle cx="3" cy="-4" r="1.8" fill="#0F172A" />
+            <path d="M-11,9 Q0,14 11,9" fill="none" stroke="#DC2626" stroke-width="5" stroke-linecap="round" />
+            <rect x="-9" y="-22" width="18" height="12" rx="2" fill="#1E3A8A" />
+          </g>
+
+          <!-- Frosty Yakutian Serge on right -->
+          <g transform="translate(652, 140)">
+            <rect x="0" y="18" width="16" height="122" rx="3" fill="#7A4F2B" />
+            <rect x="2" y="18" width="5" height="122" rx="2" fill="#9A683D" opacity="0.65" />
+            <rect x="-2" y="38" width="20" height="5" rx="2" fill="#E0F2FE" opacity="0.85" />
+            <rect x="-2" y="54" width="20" height="5" rx="2" fill="#4E3119" />
+            <rect x="-2" y="70" width="20" height="5" rx="2" fill="#4E3119" />
+            <path d="M-3,18 L8,2 L19,18 Z" fill="#E2E8F0" />
+            <circle cx="8" cy="3" r="4" fill="#FDE047" />
+            <path d="M16,42 Q32,46 42,60" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" />
+            <path d="M16,45 Q28,55 34,70" stroke="#FDE047" stroke-width="2.2" fill="none" stroke-linecap="round" />
+          </g>
+        </svg>
+
+        <div class="hero-top-controls">
+          <div class="lang-switch" id="setting-lang" role="group" aria-label="Язык / Тыл">
+            <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">Русский</button>
+            <button type="button" class="lang-btn" data-lang="sah" aria-pressed="false">Сахалыы</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="hero-badge" class="hero-badge">С Новым годом! · Саҥа дьылынан! · Праздничная викторина для всей семьи и школы</div>
+
+      <div class="start-body">
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 280 24" width="280" height="24">
+            <line x1="0" y1="12" x2="98" y2="12" stroke="#D4942A" stroke-width="1.5" opacity="0.55" />
+            <path d="M108,12 L120,4 L132,12 L120,20 Z" fill="none" stroke="#D4942A" stroke-width="1.8" />
+            <path d="M128,12 L140,2 L152,12 L140,22 Z" fill="#D4942A" opacity="0.2" stroke="#D4942A" stroke-width="2" />
+            <circle cx="140" cy="12" r="3" fill="#D4942A" />
+            <path d="M148,12 L160,4 L172,12 L160,20 Z" fill="none" stroke="#D4942A" stroke-width="1.8" />
+            <line x1="182" y1="12" x2="280" y2="12" stroke="#D4942A" stroke-width="1.5" opacity="0.55" />
+          </svg>
+        </div>
+
+        <h1 id="app-title" class="start-title">Новогодний калейдоскоп</h1>
+        <p id="app-subtitle" class="start-subtitle">
+          Праздничная викторина об истории Нового года, зимних чудесах Якутии и Чысхаане, любимых сказках, песнях и традициях народов мира.
+        </p>
+
+        <div class="chips-row">
+          <span id="chip-count" class="info-chip">30 вопросов · 3 уровня</span>
+        </div>
+
+        <div id="best-score-banner" class="best-banner" hidden>
+          <span class="best-banner-icon" aria-hidden="true">★</span>
+          <span id="best-score-text">Лучший результат: 0 из 30</span>
+        </div>
+
+        <div class="settings-panel" aria-label="Настройки викторины">
+          <div class="setting-block">
+            <span id="label-mode" class="setting-label">Режим и сложность</span>
+            <div class="mode-grid" id="setting-mode" role="group" aria-label="Режим и сложность">
+              <button type="button" class="mode-btn is-active" data-mode="all30" aria-pressed="true">Все 30 (от простого к глубокому)</button>
+              <button type="button" class="mode-btn" data-mode="quick15" aria-pressed="false">Быстрая игра (15)</button>
+              <button type="button" class="mode-btn" data-mode="easy" aria-pressed="false">Снежинка (10)</button>
+              <button type="button" class="mode-btn" data-mode="medium" aria-pressed="false">Знаток зимы (10)</button>
+              <button type="button" class="mode-btn" data-mode="hard" aria-pressed="false">Хранитель традиций (10)</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <span id="label-shuffle" class="setting-label">Порядок вопросов</span>
+            <div class="segmented-control" id="setting-shuffle" role="group" aria-label="Порядок вопросов">
+              <button type="button" class="seg-btn is-active" data-value="false" aria-pressed="true">По нарастающей</button>
+              <button type="button" class="seg-btn" data-value="true" aria-pressed="false">Вперемешку</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <span id="label-timer" class="setting-label">Таймер</span>
+            <div class="segmented-control" id="setting-timer" role="group" aria-label="Таймер">
+              <button type="button" class="seg-btn is-active" data-value="false" aria-pressed="true">Без таймера</button>
+              <button type="button" class="seg-btn" data-value="true" aria-pressed="false">30 сек / вопрос</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <span id="label-sound" class="setting-label">Звук</span>
+            <div class="segmented-control" id="setting-sound" role="group" aria-label="Звук">
+              <button type="button" class="seg-btn is-active" data-value="true" aria-pressed="true">Вкл</button>
+              <button type="button" class="seg-btn" data-value="false" aria-pressed="false">Выкл</button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" id="btn-start" class="btn btn-primary btn-lg start-cta">
+          Начать викторину
+        </button>
+      </div>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="screen-quiz" class="screen" aria-labelledby="question-text" hidden>
+      <header class="quiz-topbar card">
+        <div class="topbar-left">
+          <button type="button" id="btn-home" class="btn btn-ghost btn-sm">← На главную</button>
+          <span id="question-counter" class="counter-pill">Вопрос 1 из 30</span>
+        </div>
+
+        <div class="topbar-right">
+          <span id="score-badge" class="status-pill score-pill">Верно: 0</span>
+          <span id="streak-badge" class="status-pill streak-pill" hidden>Серия: 0</span>
+          <span id="timer-badge" class="status-pill timer-pill" hidden>30 с</span>
+          <button type="button" id="btn-lang-quiz" class="lang-quiz-btn" aria-label="Переключить язык">САХ</button>
+          <button type="button" id="btn-sound-toggle" class="icon-btn" aria-label="Выключить звук" aria-pressed="true" title="Звук">
+            <svg class="icon-sound-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            </svg>
+            <svg class="icon-sound-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <line x1="23" y1="9" x2="17" y2="15" />
+              <line x1="17" y1="9" x2="23" y2="15" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div id="progress-segments" class="progress-segments" aria-label="Прогресс по вопросам"></div>
+
+      <article class="card question-card">
+        <div class="question-meta">
+          <span id="question-category" class="category-badge">История праздника</span>
+          <span id="question-difficulty" class="diff-badge is-easy">Снежинка</span>
+          <span id="quiz-mode-pill" class="mode-pill" hidden>Работа над ошибками</span>
+          <span id="question-index-label" class="index-label">Вопрос 1</span>
+        </div>
+
+        <h2 id="question-text" class="question-title"></h2>
+
+        <figure id="question-media" class="question-media" hidden>
+          <div class="media-frame">
+            <img id="question-image" src="" alt="" loading="eager">
+          </div>
+          <figcaption class="media-caption-wrap">
+            <span id="question-media-caption" class="media-caption"></span>
+            <span id="question-media-credit" class="media-credit"></span>
+          </figcaption>
+        </figure>
+
+        <div id="options-list" class="options-list" role="group" aria-label="Варианты ответа"></div>
+
+        <p id="keyboard-hint" class="keyboard-hint">Клавиши 1–4 для выбора, Enter — далее</p>
+
+        <div id="explanation-box" class="explanation-box" hidden aria-live="polite">
+          <div id="explanation-status" class="explanation-status"></div>
+          <p id="explanation-text" class="explanation-text"></p>
+          <p id="explanation-source" class="explanation-source"></p>
+        </div>
+
+        <div class="question-footer">
+          <button type="button" id="btn-next" class="btn btn-primary btn-next" hidden>
+            Следующий вопрос →
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- RESULTS SCREEN -->
+    <section id="screen-results" class="screen card results-card" aria-labelledby="result-rank" hidden>
+      <div class="ornament-divider" aria-hidden="true">
+        <svg viewBox="0 0 280 24" width="280" height="24">
+          <line x1="0" y1="12" x2="98" y2="12" stroke="#D4942A" stroke-width="1.5" opacity="0.55" />
+          <path d="M108,12 L120,4 L132,12 L120,20 Z" fill="none" stroke="#D4942A" stroke-width="1.8" />
+          <path d="M128,12 L140,2 L152,12 L140,22 Z" fill="#D4942A" opacity="0.2" stroke="#D4942A" stroke-width="2" />
+          <circle cx="140" cy="12" r="3" fill="#D4942A" />
+          <path d="M148,12 L160,4 L172,12 L160,20 Z" fill="none" stroke="#D4942A" stroke-width="1.8" />
+          <line x1="182" y1="12" x2="280" y2="12" stroke="#D4942A" stroke-width="1.5" opacity="0.55" />
+        </svg>
+      </div>
+
+      <div class="results-hero">
+        <div class="score-ring-wrap">
+          <svg class="score-ring" viewBox="0 0 140 140" width="140" height="140" aria-hidden="true">
+            <circle class="score-ring-track" cx="70" cy="70" r="58" />
+            <circle id="score-ring-progress" class="score-ring-fill" cx="70" cy="70" r="58" />
+          </svg>
+          <div class="score-ring-center">
+            <span id="score-ring-value" class="score-ring-value">0 / 30</span>
+            <span id="score-ring-percent" class="score-ring-percent">0%</span>
+          </div>
+        </div>
+
+        <div id="new-record-pill" class="record-pill" hidden>Новый личный рекорд!</div>
+        <h2 id="result-rank" class="result-rank"></h2>
+        <p id="result-message" class="result-message"></p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span id="stat-label-correct" class="stat-label">Верных ответов</span>
+          <strong id="stat-correct" class="stat-val is-good">0</strong>
+        </div>
+        <div class="stat-box">
+          <span id="stat-label-wrong" class="stat-label">Ошибок</span>
+          <strong id="stat-wrong" class="stat-val is-bad">0</strong>
+        </div>
+        <div class="stat-box">
+          <span id="stat-label-streak" class="stat-label">Лучшая серия</span>
+          <strong id="stat-streak" class="stat-val">0</strong>
+        </div>
+        <div class="stat-box">
+          <span id="stat-label-time" class="stat-label">Время</span>
+          <strong id="stat-time" class="stat-val">0:00</strong>
+        </div>
+      </div>
+
+      <section class="diploma-panel" aria-labelledby="diploma-heading">
+        <div class="diploma-panel-head">
+          <h3 id="diploma-heading" class="diploma-heading">Новогодний диплом</h3>
+          <p id="diploma-subtitle" class="diploma-subtitle">Сохраните праздничную грамоту или отправьте в чат</p>
+        </div>
+
+        <div class="diploma-name-field">
+          <label for="diploma-name-input" id="diploma-name-label" class="diploma-name-label">
+            Ваше имя или команда для диплома (необязательно)
+          </label>
+          <input
+            type="text"
+            id="diploma-name-input"
+            class="diploma-name-input"
+            maxlength="42"
+            autocomplete="name"
+            placeholder="Например: Сардаана Алексеева, 7 «А» класс"
+          >
+        </div>
+
+        <div class="diploma-preview-wrap">
+          <canvas id="diploma-canvas" class="diploma-canvas" width="1080" height="1350" aria-label="Предпросмотр диплома"></canvas>
+        </div>
+
+        <div class="diploma-actions">
+          <button type="button" id="btn-share-diploma" class="btn btn-accent">Поделиться дипломом</button>
+          <button type="button" id="btn-share-text" class="btn btn-primary">Поделиться результатом</button>
+          <button type="button" id="btn-download-diploma" class="btn btn-secondary">Сохранить PNG</button>
+        </div>
+        <p id="diploma-status" class="diploma-status" aria-live="polite" hidden></p>
+      </section>
+
+      <div class="results-actions">
+        <button type="button" id="btn-restart" class="btn btn-primary">Пройти ещё раз</button>
+        <button type="button" id="btn-review-mistakes" class="btn btn-accent" hidden>Работа над ошибками</button>
+        <button type="button" id="btn-results-home" class="btn btn-secondary">На главную</button>
+      </div>
+
+      <section class="review-section" aria-labelledby="review-heading">
+        <div class="review-header">
+          <h3 id="review-heading" class="review-heading">Разбор ответов</h3>
+          <div class="review-filters" role="group" aria-label="Фильтр разбора ответов">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="filter-btn" data-filter="wrong" aria-pressed="false">Ошибки</button>
+            <button type="button" class="filter-btn" data-filter="correct" aria-pressed="false">Верные</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
